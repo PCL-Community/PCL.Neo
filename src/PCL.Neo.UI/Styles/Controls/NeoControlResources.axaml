@@ -1,5 +1,6 @@
 <ResourceDictionary xmlns="https://github.com/avaloniaui"
-                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:n="https://github.com/PCL-Community/PCL.Neo">
     <!-- [Button] -->
     <Thickness x:Key="NeoButtonPadding">11,5,11,6</Thickness>
     <Thickness x:Key="NeoButtonBorderThickness">1</Thickness>
@@ -216,12 +217,71 @@
     <SolidColorBrush x:Key="NeoRadioButtonOuterEllipseFillCheckedDisabledBrush" Color="{DynamicResource NeoControlFillColorDefault}" />
     <SolidColorBrush x:Key="NeoRadioButtonInnerEllipseStrokeCheckedDisabledBrush" Color="{DynamicResource NeoColorGray4}" />
     <SolidColorBrush x:Key="NeoRadioButtonInnerEllipseFillCheckedDisabledBrush" Color="{DynamicResource NeoColorGray4}" />
-    
     <!-- Button Unchecked -->
     <SolidColorBrush x:Key="NeoRadioButtonButtonBackgroundUncheckedBrush" Color="{DynamicResource NeoControlFillColorDefault}" />
-    <SolidColorBrush x:Key="NeoRadioButtonButtonForegroundUncheckedBrush" Color="{DynamicResource NeoColorGray8}" />
-    <SolidColorBrush x:Key="NeoRadioButtonButtonBorderBrushUncheckedBrush" Color="{DynamicResource NeoColorGray8}" />
-    
+    <SolidColorBrush x:Key="NeoRadioButtonButtonForegroundUncheckedBrush" Color="White" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBorderBrushUncheckedBrush" Color="White" />
+    <!-- Button Unchecked PointerOver -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBackgroundUncheckedPointerOverBrush" Color="{n:AlphaColor {DynamicResource NeoSystemAccentColorLight6}, 50}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonForegroundUncheckedPointerOverBrush" Color="White" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBorderBrushUncheckedPointerOverBrush" Color="White" />
+    <!-- Button Unchecked Pressed -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBackgroundUncheckedPressedBrush" Color="{n:AlphaColor {DynamicResource NeoSystemAccentColorLight6}, 120}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonForegroundUncheckedPressedBrush" Color="White" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBorderBrushUncheckedPressedBrush" Color="White" />
+    <!-- Button Unchecked Disabled -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBackgroundUncheckedDisabledBrush" Color="{DynamicResource NeoControlFillColorDefault}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonForegroundUncheckedDisabledBrush" Color="{DynamicResource NeoColorGray4}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBorderBrushUncheckedDisabledBrush" Color="{DynamicResource NeoColorGray4}" />
+    <!-- Button Checked -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBackgroundCheckedBrush" Color="White" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonForegroundCheckedBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBorderBrushCheckedBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <!-- Button Checked PointerOver -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBackgroundCheckedPointerOverBrush" Color="White" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonForegroundCheckedPointerOverBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBorderBrushCheckedPointerOverBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <!-- Button Checked Pressed -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBackgroundCheckedPressedBrush" Color="White" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonForegroundCheckedPressedBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBorderBrushCheckedPressedBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <!-- Button Checked Disabled -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBackgroundCheckedDisabledBrush" Color="White" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonForegroundCheckedDisabledBrush" Color="{DynamicResource NeoColorGray4}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonBorderBrushCheckedDisabledBrush" Color="{DynamicResource NeoColorGray4}" />
+    <!-- Button Accent Unchecked -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBackgroundUncheckedBrush" Color="{DynamicResource NeoControlFillColorDefault}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentForegroundUncheckedBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBorderBrushUncheckedBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <!-- Button Accent Unchecked PointerOver -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBackgroundUncheckedPointerOverBrush" Color="{DynamicResource NeoSystemAccentColorLight5}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentForegroundUncheckedPointerOverBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBorderBrushUncheckedPointerOverBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <!-- Button Accent Unchecked Pressed -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBackgroundUncheckedPressedBrush" Color="{DynamicResource NeoSystemAccentColorLight4}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentForegroundUncheckedPressedBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBorderBrushUncheckedPressedBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <!-- Button Accent Unchecked Disabled -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBackgroundUncheckedDisabledBrush" Color="{DynamicResource NeoControlFillColorDefault}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentForegroundUncheckedDisabledBrush" Color="{DynamicResource NeoColorGray4}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBorderBrushUncheckedDisabledBrush" Color="{DynamicResource NeoColorGray4}" />
+    <!-- Button Accent Checked -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBackgroundCheckedBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentForegroundCheckedBrush" Color="White" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBorderBrushCheckedBrush" Color="White" />
+    <!-- Button Accent Checked PointerOver -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBackgroundCheckedPointerOverBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentForegroundCheckedPointerOverBrush" Color="White" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBorderBrushCheckedPointerOverBrush" Color="White" />
+    <!-- Button Accent Checked Pressed -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBackgroundCheckedPressedBrush" Color="{DynamicResource NeoSystemAccentColorLight1}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentForegroundCheckedPressedBrush" Color="White" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBorderBrushCheckedPressedBrush" Color="White" />
+    <!-- Button Accent Checked Disabled -->
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBackgroundCheckedDisabledBrush" Color="{DynamicResource NeoColorGray4}" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentForegroundCheckedDisabledBrush" Color="White" />
+    <SolidColorBrush x:Key="NeoRadioButtonButtonAccentBorderBrushCheckedDisabledBrush" Color="White" />
+
     <!-- [ScrollBar] -->
     <x:Double x:Key="NeoScrollBarSize">16</x:Double>
     <CornerRadius x:Key="NeoScrollBarCornerRadius">8</CornerRadius>
