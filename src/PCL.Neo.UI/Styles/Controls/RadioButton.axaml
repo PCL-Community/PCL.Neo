@@ -10,8 +10,17 @@
                     <RadioButton Content="Test RadioButton text wrap" Width="120" />
                 </StackPanel>
                 
-                <StackPanel Grid.Column="1" Spacing="20" Background="DeepSkyBlue">
-                    <RadioButton Content="Test Button RadioButton" Classes="button" />
+                <StackPanel Grid.Column="1" Spacing="20" Background="DeepSkyBlue" Orientation="Horizontal">
+                    <StackPanel Spacing="20">
+                        <RadioButton Content="Test Button" Classes="button" />
+                        <RadioButton Content="Test Button Checked" IsChecked="True" Classes="button" />
+                        <RadioButton Content="Test Button Disabled" IsEnabled="False" Classes="button" />
+                    </StackPanel>
+                    <StackPanel Spacing="20">
+                        <RadioButton Content="Test Button Accent" Classes="button accent" />
+                        <RadioButton Content="Test Button Accent Checked" IsChecked="True" Classes="button accent" />
+                        <RadioButton Content="Test Button Accent Disabled" IsEnabled="False" Classes="button accent" />
+                    </StackPanel>
                 </StackPanel>
             </Grid>
         </Border>
@@ -244,6 +253,12 @@
             <Setter Property="MaxHeight" Value="{DynamicResource NeoRadioButtonButtonHeight}" />
             <Setter Property="HorizontalAlignment" Value="Center" />
             <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Transitions">
+                <Transitions>
+                    <BrushTransition Property="Background" Duration="0:0:0.12" />
+                    <BrushTransition Property="Foreground" Duration="0:0:0.12" />
+                </Transitions>
+            </Setter>
             <Setter Property="Template">
                 <ControlTemplate TargetType="RadioButton">
                     <ContentPresenter Name="PART_ContentPresenter"
@@ -264,6 +279,90 @@
                 <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonBackgroundUncheckedPointerOverBrush}" />
                 <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonForegroundUncheckedPointerOverBrush}" />
                 <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonBorderBrushUncheckedPointerOverBrush}" />
+            </Style>
+            
+            <Style Selector="^:pressed">
+                <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonBackgroundUncheckedPressedBrush}" />
+                <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonForegroundUncheckedPressedBrush}" />
+                <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonBorderBrushUncheckedPressedBrush}" />
+            </Style>
+            
+            <Style Selector="^:disabled">
+                <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonBackgroundUncheckedDisabledBrush}" />
+                <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonForegroundUncheckedDisabledBrush}" />
+                <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonBorderBrushUncheckedDisabledBrush}" />
+            </Style>
+            
+            <Style Selector="^:checked">
+                <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonBackgroundCheckedBrush}" />
+                <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonForegroundCheckedBrush}" />
+                <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonBorderBrushCheckedBrush}" />
+                
+                <Style Selector="^:pointerover">
+                    <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonBackgroundCheckedPointerOverBrush}" />
+                    <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonForegroundCheckedPointerOverBrush}" />
+                    <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonBorderBrushCheckedPointerOverBrush}" />
+                </Style>
+                
+                <Style Selector="^:pressed">
+                    <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonBackgroundCheckedPressedBrush}" />
+                    <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonForegroundCheckedPressedBrush}" />
+                    <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonBorderBrushCheckedPressedBrush}" />
+                </Style>
+                
+                <Style Selector="^:disabled">
+                    <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonBackgroundCheckedDisabledBrush}" />
+                    <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonForegroundCheckedDisabledBrush}" />
+                    <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonBorderBrushCheckedDisabledBrush}" />
+                </Style>
+            </Style>
+            
+            <Style Selector="^.accent">
+                <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonAccentBackgroundUncheckedBrush}" />
+                <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonAccentForegroundUncheckedBrush}" />
+                <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonAccentBorderBrushUncheckedBrush}" />
+                
+                <Style Selector="^:pointerover">
+                    <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonAccentBackgroundUncheckedPointerOverBrush}" />
+                    <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonAccentForegroundUncheckedPointerOverBrush}" />
+                    <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonAccentBorderBrushUncheckedPointerOverBrush}" />
+                </Style>
+                
+                <Style Selector="^:pressed">
+                    <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonAccentBackgroundUncheckedPressedBrush}" />
+                    <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonAccentForegroundUncheckedPressedBrush}" />
+                    <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonAccentBorderBrushUncheckedPressedBrush}" />
+                </Style>
+                
+                <Style Selector="^:disabled">
+                    <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonAccentBackgroundUncheckedDisabledBrush}" />
+                    <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonAccentForegroundUncheckedDisabledBrush}" />
+                    <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonAccentBorderBrushUncheckedDisabledBrush}" />
+                </Style>
+                
+                <Style Selector="^:checked">
+                    <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonAccentBackgroundCheckedBrush}" />
+                    <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonAccentForegroundCheckedBrush}" />
+                    <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonAccentBorderBrushCheckedBrush}" />
+                    
+                    <Style Selector="^:pointerover">
+                        <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonAccentBackgroundCheckedPointerOverBrush}" />
+                        <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonAccentForegroundCheckedPointerOverBrush}" />
+                        <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonAccentBorderBrushCheckedPointerOverBrush}" />
+                    </Style>
+                    
+                    <Style Selector="^:pressed">
+                        <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonAccentBackgroundCheckedPressedBrush}" />
+                        <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonAccentForegroundCheckedPressedBrush}" />
+                        <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonAccentBorderBrushCheckedPressedBrush}" />
+                    </Style>
+                    
+                    <Style Selector="^:disabled">
+                        <Setter Property="Background" Value="{DynamicResource NeoRadioButtonButtonAccentBackgroundCheckedDisabledBrush}" />
+                        <Setter Property="Foreground" Value="{DynamicResource NeoRadioButtonButtonAccentForegroundCheckedDisabledBrush}" />
+                        <Setter Property="BorderBrush" Value="{DynamicResource NeoRadioButtonButtonAccentBorderBrushCheckedDisabledBrush}" />
+                    </Style>
+                </Style>
             </Style>
         </Style>
     </ControlTheme>
