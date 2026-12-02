@@ -10,9 +10,8 @@
                 
                 <ResourceInclude Source="Styles/NeoBaseResources.axaml" />
                 <ResourceInclude Source="Styles/Controls/NeoControlResources.axaml" />
+                <ResourceInclude Source="Styles/Controls/NeoControls.axaml" />
             </ResourceDictionary.MergedDictionaries>
         </ResourceDictionary>
     </Styles.Resources>
-    
-    <StyleInclude Source="Styles/Controls/NeoControls.axaml" />
 </Styles>

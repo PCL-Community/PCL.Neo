@@ -1,14 +1,10 @@
-<Styles xmlns="https://github.com/avaloniaui"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-    <Styles.Resources>
-        <ResourceDictionary>
-            <ResourceDictionary.MergedDictionaries>
-                <MergeResourceInclude Source="avares://PCL.Neo.UI/Styles/Controls/Button.axaml" />
-                <MergeResourceInclude Source="avares://PCL.Neo.UI/Styles/Controls/CheckBox.axaml" />
-                <MergeResourceInclude Source="avares://PCL.Neo.UI/Styles/Controls/NeoLoading.axaml" />
-                <MergeResourceInclude Source="avares://PCL.Neo.UI/Styles/Controls/RadioButton.axaml" />
-                <MergeResourceInclude Source="avares://PCL.Neo.UI/Styles/Controls/ScrollBar.axaml" />
-            </ResourceDictionary.MergedDictionaries>
-        </ResourceDictionary>
-    </Styles.Resources>
-</Styles>
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ResourceDictionary.MergedDictionaries>
+        <MergeResourceInclude Source="avares://PCL.Neo.UI/Styles/Controls/Button.axaml" />
+        <MergeResourceInclude Source="avares://PCL.Neo.UI/Styles/Controls/CheckBox.axaml" />
+        <MergeResourceInclude Source="avares://PCL.Neo.UI/Styles/Controls/NeoLoading.axaml" />
+        <MergeResourceInclude Source="avares://PCL.Neo.UI/Styles/Controls/RadioButton.axaml" />
+        <MergeResourceInclude Source="avares://PCL.Neo.UI/Styles/Controls/ScrollBar.axaml" />
+    </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>
