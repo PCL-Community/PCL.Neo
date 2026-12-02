@@ -50,7 +50,11 @@
                 <Button Content="Failed" Classes="red" Command="{Binding ChangeStateCommand}" CommandParameter="Failed" />
                 <Button Content="Success" Command="{Binding ChangeStateCommand}" CommandParameter="Success" />
             </StackPanel>
-            <RadioButton Content="Test RadioButton" />
+            <StackPanel Spacing="16" Orientation="Horizontal" HorizontalAlignment="Left" Background="Gray">
+                <RadioButton Content="Test RadioButton" />
+                <RadioButton Content="Test RadioButton Button" Classes="button" />
+                <RadioButton Content="Test RadioButton Button Accent" Classes="button accent" />
+            </StackPanel>
         </StackPanel>
     </ScrollViewer>
 
