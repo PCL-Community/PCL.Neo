@@ -1,7 +1,9 @@
 using Avalonia;
+using Avalonia.Automation.Peers;
 using Avalonia.Controls;
 using Avalonia.Controls.Metadata;
 using Avalonia.Controls.Primitives;
+using PCL.Neo.UI.Automation.Peers;
 using PCL.Neo.UI.Controls.Primitives;
 
 namespace PCL.Neo.UI.Controls;
@@ -59,5 +61,10 @@ public class NeoLoading : TemplatedControl
         control.PseudoClasses.Set(":loading", loading);
         control.PseudoClasses.Set(":failed", failed);
         control.PseudoClasses.Set(":success", success);
+    }
+
+    protected override AutomationPeer OnCreateAutomationPeer()
+    {
+        return new NeoLoadingAutomationPeer(this);
     }
 }
