@@ -12,9 +12,18 @@ public class NeoLoadingAutomationPeer(Control owner) : ControlAutomationPeer(own
 
     protected override string GetNameCore()
     {
+        var control = (NeoLoading)Owner;
         var name = base.GetNameCore();
-        var state = ((NeoLoading)Owner).State.ToString();
+        var text = control.Text;
+        var state = control.State.ToString();
 
-        return string.IsNullOrEmpty(name) ? state : $"{name} {state}";
+        var parts = new[]
+        {
+            name,
+            text,
+            state
+        };
+
+        return string.Join("，", parts.Where(x => !string.IsNullOrWhiteSpace(x)));
     }
 }
