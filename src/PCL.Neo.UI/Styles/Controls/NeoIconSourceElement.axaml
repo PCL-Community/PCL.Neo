@@ -1,0 +1,26 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:n="https://github.com/PCL-Community/PCL.Neo">
+    <Design.PreviewWith>
+        <Border Padding="24">
+            <StackPanel Spacing="24">
+                <n:NeoIconSourceElement Foreground="Black" Width="48" Height="48">
+                    <n:NeoIconSourceElement.IconSource>
+                        <n:PathIconSource Data="M12,2 L2,7 L2,17 L12,22 L22,17 L22,7 Z" />
+                    </n:NeoIconSourceElement.IconSource>
+                </n:NeoIconSourceElement>
+            </StackPanel>
+        </Border>
+    </Design.PreviewWith>
+    
+    <ControlTheme x:Key="{x:Type n:NeoIconSourceElement}" TargetType="n:NeoIconSourceElement">
+        <Setter Property="Template">
+            <ControlTemplate>
+                <ContentPresenter
+                    Name="PART_IconPresenter"
+                    HorizontalContentAlignment="Stretch"
+                    VerticalContentAlignment="Stretch"/>
+            </ControlTemplate>
+        </Setter>
+    </ControlTheme>
+</ResourceDictionary>
